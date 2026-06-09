@@ -276,18 +276,7 @@ The model provides:
 
 ---
 
-## 👨‍💻 Team
 
-**TerraMorph Development Team**
-
-* AI/ML Engineer
-* Remote Sensing Analyst
-* Data Scientist
-* GIS Specialist
-
-(Add team member details here)
-
----
 
 ## 📜 License
 
